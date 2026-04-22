@@ -5,63 +5,63 @@ import { AvailableProduct, Product } from "~/models/Product";
 
 export const products: Product[] = [
   {
-    description: "Short Product Description1",
+    description: "9023 pieces",
     id: "7567ec4b-b10c-48c5-9345-fc73c48a80aa",
-    price: 24,
-    title: "ProductOne",
+    price: 999,
+    title: "LEGO Star Wars Death Star",
   },
   {
-    description: "Short Product Description7",
+    description: "7541 pieces",
     id: "7567ec4b-b10c-48c5-9345-fc73c48a80a1",
-    price: 15,
-    title: "ProductTitle",
+    price: 800,
+    title: "LEGO Star Wars Millennium Falcon",
   },
   {
-    description: "Short Product Description2",
+    description: "2970 pieces",
     id: "7567ec4b-b10c-48c5-9345-fc73c48a80a3",
-    price: 23,
-    title: "Product",
+    price: 300,
+    title: "LEGO Jango Fett’s Starship",
   },
   {
-    description: "Short Product Description4",
+    description: "1445 pieces",
     id: "7567ec4b-b10c-48c5-9345-fc73348a80a1",
-    price: 15,
-    title: "ProductTest",
+    price: 190,
+    title: "LEGO Transformers Soundwave",
   },
   {
-    description: "Short Product Descriptio1",
+    description: "4090 pieces",
     id: "7567ec4b-b10c-48c5-9445-fc73c48a80a2",
-    price: 23,
-    title: "Product2",
+    price: 330,
+    title: "LEGO Ideas River Steamboat",
   },
   {
-    description: "Short Product Description7",
+    description: "5347 pieces",
     id: "7567ec4b-b10c-45c5-9345-fc73c48a80a1",
-    price: 15,
-    title: "ProductName",
+    price: 120,
+    title: "LEGO Icons Game Boy",
   },
 ];
 
 export const availableProducts: AvailableProduct[] = products.map(
-  (product, index) => ({ ...product, count: index + 1 })
+  (product, index) => ({ ...product, count: index + 1 }),
 );
 
 export const cart: CartItem[] = [
   {
     product: {
-      description: "Short Product Description1",
+      description: "9023 pieces",
       id: "7567ec4b-b10c-48c5-9345-fc73c48a80aa",
-      price: 24,
-      title: "ProductOne",
+      price: 999,
+      title: "LEGO Star Wars Death Star",
     },
     count: 2,
   },
   {
     product: {
-      description: "Short Product Description7",
+      description: "5347 pieces",
       id: "7567ec4b-b10c-45c5-9345-fc73c48a80a1",
-      price: 15,
-      title: "ProductName",
+      price: 120,
+      title: "LEGO Icons Game Boy",
     },
     count: 5,
   },
